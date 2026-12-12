@@ -27,4 +27,10 @@ ENV/
 media/
 
 # Local development settings
-local_settings.py 
+local_settings.py
+# Local environment and editors
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+*.swp
